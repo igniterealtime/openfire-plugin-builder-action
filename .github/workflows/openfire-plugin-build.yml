@@ -72,7 +72,7 @@ jobs:
 
       - id: get-name
         name: Fetch package name
-        uses: mikefarah/yq@d2d657eacc2cbba1dbfc29afd11198a855cc4db5 # master as of 2024-10-05, includes bugfixes not currently in a release
+        uses: mikefarah/yq@f2944b823f84906a127dbd29e4c2a3e60c4e550e  # v4.5.3 v4
         with:
           cmd: yq -p=xml --xml-skip-proc-inst '.project.artifactId' pom.xml
 
